@@ -10,7 +10,7 @@ Group:         Development/Libraries
 URL:           http://code.google.com/p/win-iconv
 Source0:       http://win-iconv.googlecode.com/files/win-iconv-%{version}.tar.bz2
 BuildArch:     noarch
-ExclusiveArch: %{ix86} x86_64
+ExclusiveArch: %{ix86} x86_64 %{arm}
 
 BuildRequires: mingw32-filesystem >= 95
 BuildRequires: mingw32-gcc
